@@ -110,14 +110,10 @@ These views provide a reporting layer between the SQL Server data warehouse and 
 
 The warehouse is connected to Power BI to provide interactive business intelligence dashboards.
 
-The report contains six analytical pages:
+The report contains Two analytical pages:
 
 1. **Executive Overview** – High-level business performance and key performance indicators.
 2. **Sales Performance** – Revenue trends and sales performance analysis.
-3. **Customer Analytics** – Customer distribution, purchasing behaviour, and customer value.
-4. **Product & Category** – Product and category performance.
-5. **Seller & Delivery** – Seller revenue performance and seller revenue by state.
-6. **Reviews & Payments** – Customer review and payment analysis.
 
 ### Dashboard Previews
 
@@ -268,11 +264,11 @@ Additional technical documentation and diagrams are available in the `docs/` dir
 
 | Resource                      | Description                                                         |
 | ----------------------------- | ------------------------------------------------------------------- |
-| `docs/Data_Dictionary.md.txt` | Descriptions of warehouse tables, columns, keys, and relationships. |
+| `docs/Data_Dictionary.md` | Descriptions of warehouse tables, columns, keys, and relationships. |
 | `docs/architecture/`          | Overall data warehouse architecture diagram and editable source.    |
 | `docs/diagrams/`              | ETL process, data model, and schema diagrams.                       |
 | `docs/images/`                | SQL Server implementation screenshot.                               |
-| `powerbi/README.md.txt`       | Power BI report documentation.                                      |
+| `powerbi/README.md`       | Power BI report documentation.                                      |
 | `datasets/README.md`          | Dataset documentation.                                              |
 
 ## Project Outcomes

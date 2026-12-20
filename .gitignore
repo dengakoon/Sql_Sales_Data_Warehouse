@@ -1,0 +1,43 @@
+
+# Python virtual environments
+venv/
+.venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Raw and cleaned datasets
+datasets/raw/*
+datasets/cleaned/*
+
+# SQL Server / Visual Studio temporary files
+.vs/
+*.user
+*.suo
+*.cache
+
+# SQL Server database files and backups
+*.mdf
+*.ldf
+*.bak
+*.trn
+
+# Temporary files and logs
+*.log
+*.tmp
+*.temp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Power BI duplicate/export copies
+powerbi/exports/
+
+# Environment and secret files
+.env
+.env.*
+!.env.example
